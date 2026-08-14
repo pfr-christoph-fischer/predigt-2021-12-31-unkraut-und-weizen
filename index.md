@@ -10,9 +10,9 @@ series: Adventszeit 2021-22
 summary: "Unkraut und Weizen wachsen nebeneinander. Gutes und Böses läßt sich nicht immer scharf auseinanderhalten. Auch 2021 nicht -- weder in unserer Gesellschaft, noch in der Kirche oder in meinem Leben. Wie gut, dass Gott gnädig ist."
 source: pfarrplaner
 source_id: "233@www.pfarrplaner.de"
-cover: cover.jpg
+cover: unkraut-und-weizen.jpg
 cover_alt: "Titelbild zur Predigt \"Unkraut und Weizen\"."
-audio: audio.mp3
+audio: unkraut-und-weizen.mp3
 audio_duration: "9:02"
 legacy_id: 233
 events:
